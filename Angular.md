@@ -1,4 +1,6 @@
-## Creating an Angular Library
+# Angular Tricks
+
+### Creating an Angular Library
 
 How to create an Angular library that can be published on npmjs and installed via npm.
 
