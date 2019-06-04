@@ -4,6 +4,8 @@
 
 [[CSS Tricks|CSS]]
 
-[[Design|Design]]
+[[Design Stuff|Design]]
 
 [[Development Stuff|Development]]
+
+[[Server Stuff|Server]]
